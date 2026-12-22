@@ -1,0 +1,24 @@
+# This is workflow name
+name: Hello
+
+# runs on trigger
+on:
+  push:
+      branches: [main]
+
+# these are jobs inside the workflow
+jobs:
+
+  # this is the name of job
+  greet:
+    # this is github runner, each jobs works on runner
+    runs-on: ubuntu-latest
+    steps:
+      - name: say hello to users
+        run: echo "Hello Frndzz"
+
+  Display-Version:
+    runs-on: ubuntu-latest
+    steps:
+      - name: shows the version of python and docker
+        run: docker --version && python --version
